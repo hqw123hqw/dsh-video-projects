@@ -28,3 +28,8 @@ finalframes/
 # Python 缓存
 __pycache__/
 *.pyc
+
+# 视频项目产物（放在仓库外，此处仅兜底忽略）
+videos/*/*.mp4
+videos/*/*.wav
+videos/*/*.png
