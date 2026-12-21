@@ -1,0 +1,26 @@
+# 依赖
+node_modules/
+**/node_modules/
+
+# 音频 / 视频 / 生成物
+*.wav
+*.mp4
+*.mov
+*.png
+*.jpg
+*.gif
+*.webp
+
+# 预览与临时目录
+previews/
+check/
+finalframes/
+**/previews/
+**/check/
+**/finalframes/
+
+# 日志
+*.log
+
+# 凭据（绝不入库）
+.github_token
