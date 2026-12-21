@@ -33,3 +33,7 @@ __pycache__/
 videos/*/*.mp4
 videos/*/*.wav
 videos/*/*.png
+
+# 成品视频：按项目放行
+!videos/ai-camera-review/output/*.mp4
+!videos/_archive/*/*.mp4

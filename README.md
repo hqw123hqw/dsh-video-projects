@@ -10,9 +10,10 @@ videos/
 │   ├── src/                   # 渲染代码（common / bg / parts / scenes / render / music）
 │   ├── docs/                  # 脚本、创作说明
 │   ├── assets/                # 素材（当前为空，画面均由代码生成）
+│   ├── output/                # 成品视频（mp4 入库）
 │   ├── package.json           # 依赖（@napi-rs/canvas）
 │   └── package-lock.json
-├── _archive/                  # 早期版本归档（不用于出片）
+├── _archive/                  # 早期版本归档（含各自成品视频）
 │   ├── particle-version/
 │   ├── minimal-version/
 │   └── vibe-version/
@@ -20,6 +21,7 @@ videos/
     ├── src/
     ├── docs/
     ├── assets/
+    ├── output/                # 成品视频放这里
     └── package.json
 ```
 
