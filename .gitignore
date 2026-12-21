@@ -24,3 +24,7 @@ finalframes/
 
 # 凭据（绝不入库）
 .github_token
+
+# Python 缓存
+__pycache__/
+*.pyc
