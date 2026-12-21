@@ -34,6 +34,5 @@ videos/*/*.mp4
 videos/*/*.wav
 videos/*/*.png
 
-# 成品视频：按项目放行
+# 成品视频：只入库当前项目的最终版
 !videos/ai-camera-review/output/*.mp4
-!videos/_archive/*/*.mp4

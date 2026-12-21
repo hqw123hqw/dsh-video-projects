@@ -13,7 +13,7 @@ videos/
 │   ├── output/                # 成品视频（mp4 入库）
 │   ├── package.json           # 依赖（@napi-rs/canvas）
 │   └── package-lock.json
-├── _archive/                  # 早期版本归档（含各自成品视频）
+├── _archive/                  # 早期版本归档（只留源码，成品视频不入库）
 │   ├── particle-version/
 │   ├── minimal-version/
 │   └── vibe-version/
